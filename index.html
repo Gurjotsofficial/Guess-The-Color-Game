@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess The Color</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: bisque;
+        }
+
+    #Title{
+        color: rgb(97, 22, 22);
+        font-size: 40px;
+    }
+    
+
+    #options-container {
+        display: grid;
+        grid-template-columns: repeat(3, 0fr);
+    }
+    #options-container > div{
+        height: 60px;
+        width: 60px;
+        margin: 5px;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+
+    #options-container > div:hover{
+        scale: 1.1;
+        transition: 0.45s all;
+    }
+
+    </style>
+</head>
+<body>
+    <div>
+        <h1 id="Title">Guess The Color</h1>
+    </div>
+    <div>
+        <h2 id="color-code">rgb(255,0,0)</h2>
+        <h3>Score : <span id="score">0</span></h3><br>
+    </div>
+
+    <div id = "options-container">
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
